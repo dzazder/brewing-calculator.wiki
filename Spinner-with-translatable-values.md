@@ -37,7 +37,4 @@
     android:id="@+id/sp_temp_scale"
     android:entries="@array/temp_scale"></Spinner>
 ```
-    * in `code` file
-```java
-aaaa
-```
+    * in code file
