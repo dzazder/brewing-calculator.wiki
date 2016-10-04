@@ -38,3 +38,9 @@
     android:entries="@array/temp_scale"></Spinner>
 ```
     * in code file
+```java
+Spinner spWeightUnit = new Spinner(getContext());
+ArrayAdapter<CharSequence> spinnerArrayAdapter = ArrayAdapter.createFromResource(getContext(),
+    R.array.weight_light_unit, android.R.layout.simple_spinner_item);
+spWeightUnit.setAdapter(spinnerArrayAdapter);
+```
