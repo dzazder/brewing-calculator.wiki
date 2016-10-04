@@ -27,7 +27,6 @@
 ```
 
 * Create your spinner:
-    + in `res` file:
 ```xml
 <Spinner
     android:layout_width="wrap_content"
@@ -37,7 +36,7 @@
     android:id="@+id/sp_temp_scale"
     android:entries="@array/temp_scale"></Spinner>
 ```
-asdasdasd
+or dynamically:
 ```java
 Spinner spWeightUnit = new Spinner(getContext());
 ArrayAdapter<CharSequence> spinnerArrayAdapter = ArrayAdapter.createFromResource(getContext(),
