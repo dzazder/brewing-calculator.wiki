@@ -7,7 +7,7 @@ public enum WeightUnit {
 }
 ```
 
-* in `entities/BCalcConf' create field contained default value for your new property and create getter and setter for this field
+* in `entities/BCalcConf` create field contained default value for your new property and create getter and setter for this field
 ```java
 ...
 private WeightUnit defWeightUnit;
@@ -22,7 +22,7 @@ public void setDefWeightUnit(WeightUnit defWeightUnit) {
 }
 ```
 
-* modify default constructor in `entities/BCalcConf'
+* modify default constructor in `entities/BCalcConf`
 ```java
 public BCalcConf() {
     ...
