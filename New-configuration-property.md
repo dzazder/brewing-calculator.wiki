@@ -115,6 +115,23 @@ public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle sa
     int spinnerWeightPosition = weightUnit.getPosition(valSelectedInWeightUnit);
     spDefaultWeightUnit.setSelection(spinnerWeightPosition);
     ...
+    btnSettingsSave.setOnClickListener(new View.OnClickListener() {
+        @Override
+        public void onClick(View view) {
+            ...
+            WeightUnit defWeightUnit = WeightUnit.G;
+            String weightUnit = spDefaultWeightUnit.getSelectedItem().toString();
+            if (weightUnit.equals(getActivity().getResources().getString(R.string.weight_unit_oz))) {
+                defWeightUnit = WeightUnit.OZ;
+            }
+            ...
+            AppConfiguration.getInstance().defaultSettings.setDefWeightUnit(defWeightUnit);
+            ...
+            conf.setDefWeightUnit(defWeightUnit);
+            ...
+        }
+    }
+    ...
 }
 ```
 * modify place in your `code` when you want to use new configuration property
