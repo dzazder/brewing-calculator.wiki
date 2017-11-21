@@ -6,7 +6,8 @@ This wiki is created for developers who want to develop Brewing Calculator app.
 
 ### How it works?
 * [[Alcohol calculations|Alcohol-calculations]]
+* [[Gravity units calculations|Gravity-units-calculations]]
 
 ### List of How To topics:
-* [[how to create a Spinner with translatable values|Spinner-with-translatable-values]]
-* [[how to create a new configuration property|New-configuration-property]]
+* [[How to create a Spinner with translatable values|Spinner-with-translatable-values]]
+* [[How to create a new configuration property|New-configuration-property]]
